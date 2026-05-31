@@ -1,0 +1,39 @@
+# Environment variables - NEVER commit these!
+.env
+*.env
+!.env.example
+
+# Node modules
+node_modules/
+extension/node_modules/
+
+# Build output
+extension/out/
+extension/dist/
+*.vsix
+
+# TypeScript
+*.tsbuildinfo
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Made with Bob

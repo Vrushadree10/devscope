@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "coral": {
+      "type": "streamable-http",
+      "url": "http://localhost:3000/mcp",
+      "disabled": false
+    }
+  }
+}
+
+// Made with Bob

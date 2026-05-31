@@ -1,0 +1,35 @@
+{
+  "name": "devscope",
+  "displayName": "DevScope",
+  "description": "Investigate any file across GitHub, Slack and Sentry using Coral SQL JOINs",
+  "version": "0.0.1",
+  "publisher": "devscope",
+  "author": "DevScope Contributors",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/devscope"
+  },
+  "engines": { "vscode": "^1.85.0" },
+  "categories": ["Other"],
+  "keywords": ["github", "slack", "sentry", "coral", "investigation", "debugging"],
+  "activationEvents": ["onCommand:devscope.investigate"],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [{
+      "command": "devscope.investigate",
+      "title": "DevScope: Investigate this file"
+    }]
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "pretest": "npm run compile"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/vscode": "^1.85.0",
+    "@types/node": "^18.0.0"
+  },
+  "dependencies": { "node-fetch": "^3.3.0" }
+}
